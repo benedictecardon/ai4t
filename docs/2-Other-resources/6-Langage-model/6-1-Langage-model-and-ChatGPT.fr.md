@@ -28,9 +28,23 @@ Cette série de vidéos « ChatGPT en 5 mn » a été réalisée par Alexandre T
 
 **Synopsis** « Quelles sont les limites de ChatGPT ? Stéréotypes, erreurs factuelles, … : Explications en 5’. Cette vidéo présente les limites et faiblesses majeures des modèles de langage tels que ChatGPT ou Bard.
 
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/5HVR3cVFot4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
+
+### Episode#4 : Limites et faiblesse des modèles de langage
+
+**Synopsis** « Cette vidéo présente les principales forces des modèles de langage tels que ChatGPT, Gemini ou Mistral. En dépit de certaines faiblesses, ils possèdent également un grand nombre de forces telles que:
+1.leur capacité à analyser un contexte donné pour fournir une réponse adaptée à une tâche
+2.leur utilisation d'outils externes (par exemple Wikipedia)
+3.la grande diversité des données sur lesquelles ils ont été entraîné
+4.leur capacité à produire des raisonnements basiques
+5.leur "sens commun" dans certains contextes
+6.leur capacité à nous aider à trouver des idées créatives
+
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/xXHWTC4mJBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
 Ces vidéos sont également accessibles sur le site de médiation d’Inria : [Pixees](https://pixees.fr/modeles-de-langage-avec-lexemple-de-chatgpt-explications-en-5-mn/)  
+
+
 
 ## 2 - Comprendre ce qu'est ChatGPT
 
